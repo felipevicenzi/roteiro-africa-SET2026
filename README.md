@@ -1,0 +1,1 @@
+# roteiro-africa-SET2026
